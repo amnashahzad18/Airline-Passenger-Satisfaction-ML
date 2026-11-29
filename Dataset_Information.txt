@@ -1,0 +1,12 @@
+Dataset: Airline Passenger Satisfaction
+Source: Kaggle
+URL: https://www.kaggle.com/datasets/teejmahal20/airline-passenger-satisfaction
+
+Files included:
+- train.csv
+- test.csv
+
+The original dataset files are combined by the project workflow, then a stratified
+70/30 train/test split is created. The target is satisfaction. The dataset contains
+passenger details, flight information, delay information, and service ratings.
+Please verify dataset dimensions and feature details by running the notebook.

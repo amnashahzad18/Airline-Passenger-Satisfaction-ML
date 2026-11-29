@@ -1,0 +1,1 @@
+Run train_model.py to generate model artifacts in this folder. The uploaded best_model.pkl was not copied because inspection showed it was not a valid pipeline object for the Streamlit app as expected.

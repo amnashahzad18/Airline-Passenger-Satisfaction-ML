@@ -1,0 +1,8 @@
+1. Dataset source (Kaggle):
+https://www.kaggle.com/datasets/teejmahal20/airline-passenger-satisfaction
+
+2. Project presentation video (Google Drive - Restricted):
+<PASTE YOUR GOOGLE DRIVE VIDEO LINK HERE>
+
+3. GitHub repository:
+<PASTE YOUR GITHUB REPOSITORY LINK HERE>
